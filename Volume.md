@@ -1,14 +1,14 @@
 Commands related to docker volumes. In a Linux system volumes are usual located in _/var/lib/docker/volumes/_. 
 
-** List all volumes**
+**List all volumes**
 
 `docker volume ls`
 
-** Remove a volume**
+**Remove a volume**
 
 `docker volume rm <volume-id>`
 
-** Remove unused volumes**
+**Remove unused volumes**
 
 `docker volume prune`
 
