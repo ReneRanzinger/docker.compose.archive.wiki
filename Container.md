@@ -4,3 +4,6 @@ List of commands related to docker containers.
 
 `docker container ls`
 
+**Login to container**
+
+`docker exec -it <container> bash`
